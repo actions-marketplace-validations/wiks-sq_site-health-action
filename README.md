@@ -52,3 +52,6 @@ Free browser-based checkers (headers, SSL, redirects, DNS mail records): https:/
 A written, prioritised report for your site is available as a paid service from the same hub.
 
 MIT licensed.
+
+## More from the same author
+- Free Finnish validation API (Y-tunnus, IBAN, viitenumero, hetu, holidays): https://api.marginnotes.me ; Pro bulk key (9 EUR): https://saarinen7.gumroad.com/l/mghikt
