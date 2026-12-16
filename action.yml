@@ -1,0 +1,31 @@
+name: 'Website Health Check'
+description: 'Fail or warn CI on missing security headers, expiring TLS certificates and bad redirect chains. No dependencies.'
+author: 'wiks-sq'
+branding:
+  icon: 'shield'
+  color: 'green'
+inputs:
+  urls:
+    description: 'URLs to check, one per line or comma-separated (https:// assumed if missing)'
+    required: true
+  min-cert-days:
+    description: 'Fail if the TLS certificate expires in fewer days than this'
+    default: '14'
+  max-redirects:
+    description: 'Fail if the redirect chain is longer than this'
+    default: '3'
+  required-headers:
+    description: 'Comma-separated headers that must be present (fail)'
+    default: 'strict-transport-security,x-content-type-options'
+  recommended-headers:
+    description: 'Comma-separated headers that only produce a warning when missing'
+    default: 'content-security-policy,x-frame-options,referrer-policy,permissions-policy'
+  fail-on-warning:
+    description: 'Treat warnings as failures (true/false)'
+    default: 'false'
+outputs:
+  result:
+    description: 'JSON report of all checks'
+runs:
+  using: 'node20'
+  main: 'index.js'
