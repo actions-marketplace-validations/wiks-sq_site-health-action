@@ -7,7 +7,7 @@ A small, dependency-free GitHub Action that checks your site in CI and fails (or
 - **Redirect problems** – loops, chains that are too long, final URL not HTTPS, http:// not redirecting to https://
 - Error responses (4xx/5xx) on the final URL
 
-Results show as annotations and in the job summary. Runs on Node 20, no install step, no network calls except to the URLs you list.
+Results show as annotations and in the job summary. Runs on Node 24, no install step, no network calls except to the URLs you list.
 
 ## Usage
 
@@ -48,7 +48,7 @@ This is a quick CI guard, not a full audit. It does not parse CSP quality, check
 
 ## Want more?
 
-Free browser-based checkers (headers, SSL, redirects, DNS mail records): https://gigs.marginnotes.me/tools/
+Free browser-based checkers (headers, SSL, redirects, DNS mail records): https://gigs.marginnotes.me/
 A written, prioritised report for your site is available as a paid service from the same hub.
 
 MIT licensed.

@@ -113,7 +113,7 @@ async function check(u) {
     console.log(`${status}  ${r.url}  cert=${r.info.certDaysLeft ?? '-'}d redirects=${r.info.redirects ?? '-'}`);
     md.push(`| ${r.url} | ${status} | ${r.info.certDaysLeft ?? '-'} | ${r.info.redirects ?? '-'} |`);
   }
-  md.push('', 'Free checkers & paid full report: https://gigs.marginnotes.me/tools/');
+  md.push('', 'Free checkers & paid full report: https://gigs.marginnotes.me/');
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, md.join('\n') + '\n');
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'result=' + JSON.stringify(results) + '\n');
   process.exit(bad || (failOnWarn && warn) ? 1 : 0);
