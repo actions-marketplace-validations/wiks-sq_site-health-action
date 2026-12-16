@@ -1,0 +1,13 @@
+name: example-site-health
+on:
+  schedule: [{ cron: '0 6 * * *' }]
+  workflow_dispatch:
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: wiks-sq/site-health-action@v1
+        with:
+          urls: |
+            https://example.org
+          min-cert-days: 14
