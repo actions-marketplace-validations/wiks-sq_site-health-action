@@ -55,3 +55,7 @@ MIT licensed.
 
 ## More from the same author
 - Free Finnish validation API (Y-tunnus, IBAN, viitenumero, hetu, holidays): https://api.marginnotes.me ; Pro bulk key (9 EUR): https://saarinen7.gumroad.com/l/mghikt
+
+---
+
+Free and open source. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/wikssq) ☕
